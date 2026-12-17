@@ -1,0 +1,35 @@
+\clearpage
+% =============================================================================
+% SUPPLEMENTARY FIGURES (Extended Data figures of v6)
+% =============================================================================
+
+\begin{figure}[p]
+\centering
+\IfFileExists{Figures/v7/ed1_city_locations.png}{\includegraphics[width=\textwidth]{Figures/v7/ed1_city_locations.png}}{\fbox{Figure file missing: \texttt{\detokenize{Figures/v7/ed1_city_locations.png}}}}
+\suppfigcaption{The 254 study cities.}{All GHS-UCDB R2024A urban centres with at least two million inhabitants in 2025, coloured by K\"oppen climate group (one highland city in grey); symbol size scales with population. The full list is given in Supplementary Table~\ref{tab:city_list}.}\label{fig-city_locations}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\IfFileExists{Figures/v7/ed2_constraint_landcover.png}{\includegraphics[width=\textwidth]{Figures/v7/ed2_constraint_landcover.png}}{\fbox{Figure file missing: \texttt{\detokenize{Figures/v7/ed2_constraint_landcover.png}}}}
+\suppfigcaption{Sensitivity of urban NEP and of the tree contribution to the long-term level and to land cover as a model input.}{City NEP (\textbf{a}; totals over 254 cities in Tg\,C\,yr$^{-1}$) and tree contribution ratio (\textbf{b}) with no level constraint, one common NEP/GPP range for all vegetation, the class-specific interquartile ranges (main estimate) and the class median ratios. \textbf{c}, Tree contribution ratio (main constraint) in 40 cities predicted with the land-cover-dependent models and with models retrained without land cover. Details in Supplementary Note~\ref{note:levels}.}\label{fig-constraint}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\IfFileExists{Figures/v7/ed3_drivers.png}{\includegraphics[width=\textwidth]{Figures/v7/ed3_drivers.png}}{\fbox{Figure file missing: \texttt{\detokenize{Figures/v7/ed3_drivers.png}}}}
+\suppfigcaption{Predictor importance for urban NEP.}{\textbf{a}, Mean normalised XGBoost permutation importance and ridge coefficients across 254 within-city models, with apparent (GPP-dependent) light- and water-use efficiencies and with GPP-free theoretical efficiencies. \textbf{b}, Importance of city-level predictors in the cross-city model of NEP. Importances describe the prediction models, largely recover their inputs and do not identify causal controls. EVI denotes EVI2.}\label{fig-drivers}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\IfFileExists{Figures/v7/ed4_socioeconomic.png}{\includegraphics[width=\textwidth]{Figures/v7/ed4_socioeconomic.png}}{\fbox{Figure file missing: \texttt{\detokenize{Figures/v7/ed4_socioeconomic.png}}}}
+\suppfigcaption{NEP, population and night-time lights.}{\textbf{a}, Distributions over the 254 cities of the within-city Spearman correlation, across $\sim$460-m pixels, between NEP and night-time light radiance, between NEP and population density, and between vegetation fraction and population density. \textbf{b}, Per-capita biogenic NEP by region. \textbf{c}, Change in vegetation fraction between 2016--2020 and 2021--2025 against the 2025/2016 ratio of night-time light radiance.}\label{fig-socioeconomic}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\IfFileExists{Figures/v7/ed5_framework.png}{\includegraphics[width=\textwidth]{Figures/v7/ed5_framework.png}}{\fbox{Figure file missing: \texttt{\detokenize{Figures/v7/ed5_framework.png}}}}
+\suppfigcaption{Analytical framework.}{Monthly 30-m HLS greenness and Dynamic World land cover, 0.05$^\circ$ meteorology and UFLUX models trained on 598 eddy-covariance sites give monthly GPP, respiration, NEE and ET for 254 urban centres; the long-term NEP level is constrained by independent net-to-gross production ratios and ET by precipitation on non-vegetated surfaces, and the maps are evaluated at urban flux towers before land-cover, carbon--water, transition, location and socio-economic analyses.}\label{fig-overview}
+\end{figure}
+\clearpage
