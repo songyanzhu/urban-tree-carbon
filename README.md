@@ -8,7 +8,7 @@ using UFLUX models trained on eddy-covariance data and Harmonized Landsat Sentin
 contribution of trees and other land-cover classes to city carbon uptake and water use.
 
 ## Data
-Analysis tables, Source Data and city summary rasters: Zenodo, https://doi.org/10.5281/zenodo.25298667 (CC BY 4.0).
+Analysis tables, Source Data and city summary rasters: Zenodo, https://doi.org/10.5281/zenodo.25298666 (all versions; v1.1 = https://doi.org/10.5281/zenodo.25321723, CC BY 4.0).
 
 Flux-tower and site-level data are not distributed. FLUXNET, AmeriFlux, ICOS and TERN data are available from their
 providers; the two Muenster urban tower records were supplied by the tower operators and have no public release.
@@ -37,4 +37,4 @@ with the tower data.
 Code: MIT (see LICENSE). Data on Zenodo: CC BY 4.0.
 
 ## Citation
-Please cite the paper and the Zenodo record (https://doi.org/10.5281/zenodo.25298667).
+Please cite the paper and the Zenodo record (https://doi.org/10.5281/zenodo.25298666).
